@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+db8108c37f95eb42b812584fd6bf9469b67f4014a1f247101427297449b16c65  Theorems/BapatBeg/A.lean
+36276bdc35913b2d04e7ca57a9a25efb938faad5ee518fa9879c039c46540010  Theorems/BapatBeg/B.lean
+89921434c106d75222948cb125424f768dcdf556e78c088773193fe522115e49  Theorems/BapatBeg/Equiv.lean

@@ -1,0 +1,14 @@
+{
+  "slug": "BapatBeg",
+  "issue": "TuriMath/bapat-beg-theorem#1",
+  "tier": 3,
+  "source": "Bapat & Beg, Sankhya Ser. A 51 (1989) 79-93; Wikipedia 'Bapat-Beg theorem'; proof idea after Hande (1994)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Matrix.permanent", "Tuple.sort", "Tuple.monotone_sort", "iIndepFun.meas_iInter", "measureReal_biUnion_finset", "measureReal_diff", "DomMulAct.stabilizer_card", "Equiv.ofFiberEquiv", "Finset.sum_fiberwise", "Equiv.prod_comp"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proof: bin each X_j by the cut points x_1<..<x_k; X_(r)<=x iff #{j: X_j<=x}>=r+1, so the event is a disjoint union over bin assignments b with cumulative counts >= n_t; independence gives prod_j p_j(b_j). Permanent = sum over permutations of prod p; grouping permutations by the assignment b = beta∘sigma, DomMulAct.stabilizer_card gives each orbit member exactly prod(block sizes)! times, which cancels the denominator. The nested sum over i is exactly the sum over cumulative-count profiles. No continuity used. First proof in Lean of the joint (k>=2) formula; k=1 existed elsewhere."
+}

@@ -2,3 +2,4 @@
 import Theorems.BapatBeg.A
 import Theorems.BapatBeg.B
 import Theorems.BapatBeg.Equiv
+import Theorems.BapatBeg.Proof
